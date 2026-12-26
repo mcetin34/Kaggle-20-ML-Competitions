@@ -6,6 +6,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | # | Project | Category | Status |
 |---:|---|---|---|
 | 01 | [Wild Blueberry Yield Prediction](01_Wild_Blueberry_Yield/) | Regression | Notebook and Kaggle submission completed |
+| 02 | [Mohs Hardness Prediction](02_Mohs_Hardness/) | Regression | Notebook and Kaggle submission completed |
 
 More projects will be added as they are completed.
 
