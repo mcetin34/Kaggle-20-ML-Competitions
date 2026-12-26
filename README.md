@@ -1,2 +1,14 @@
 # Kaggle-20-ML-Competitions
 Applied Machine Learning Portfolio – 20 Kaggle Competitions
+
+## Project index
+
+| # | Project | Category | Status |
+|---:|---|---|---|
+| 01 | [Wild Blueberry Yield Prediction](01_Wild_Blueberry_Yield/) | Regression | Notebook and Kaggle submission completed |
+
+More projects will be added as they are completed.
+
+## Data and licensing
+
+MIT applies to original code and documentation, not third-party competition data. Raw competition files, submission files, and model weights are not distributed by default. Follow each project's official Kaggle source and competition rules.
