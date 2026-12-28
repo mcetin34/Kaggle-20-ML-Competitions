@@ -9,6 +9,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 02 | [Mohs Hardness Prediction](02_Mohs_Hardness/) | Regression | Notebook and Kaggle submission completed |
 | 03 | [Gemstone Price Prediction](03_Gemstone_Price/) | Regression | Notebook and predictions completed; Kaggle score pending |
 | 04 | [Abalone Age Prediction](04_Abalone_Age/) | Regression | Notebook and Kaggle submission completed |
+| 05 | [Kidney Stone Prediction](05_Kidney_Stone/) | Classification | Notebook and predictions completed; Kaggle score unavailable |
 
 More projects will be added as they are completed.
 
