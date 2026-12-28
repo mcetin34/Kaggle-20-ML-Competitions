@@ -10,6 +10,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 03 | [Gemstone Price Prediction](03_Gemstone_Price/) | Regression | Notebook and predictions completed; Kaggle score pending |
 | 04 | [Abalone Age Prediction](04_Abalone_Age/) | Regression | Notebook and Kaggle submission completed |
 | 05 | [Kidney Stone Prediction](05_Kidney_Stone/) | Classification | Notebook and predictions completed; Kaggle score unavailable |
+| 06 | [Hotel Reservation Cancellation Prediction](06_Hotel_Reservation/) | Classification | Notebook and Kaggle submission completed |
 
 More projects will be added as they are completed.
 
