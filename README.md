@@ -12,6 +12,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 05 | [Kidney Stone Prediction](05_Kidney_Stone/) | Classification | Notebook and predictions completed; Kaggle score unavailable |
 | 06 | [Hotel Reservation Cancellation Prediction](06_Hotel_Reservation/) | Classification | Notebook and Kaggle submission completed |
 | 07 | [Wine Quality Prediction](07_Wine_Quality/) | Multiclass classification | Notebook and predictions completed; Kaggle score unverified |
+| 08 | [Software Defect Pattern Clustering](08_Software_Defect_Clustering/) | Clustering and binary classification | Notebook and predictions completed; Kaggle score unverified |
 
 More projects will be added as they are completed.
 
