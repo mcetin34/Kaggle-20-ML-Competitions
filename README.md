@@ -14,6 +14,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 07 | [Wine Quality Prediction](07_Wine_Quality/) | Multiclass classification | Notebook and predictions completed; Kaggle score unverified |
 | 08 | [Software Defect Pattern Clustering](08_Software_Defect_Clustering/) | Clustering and binary classification | Notebook and predictions completed; Kaggle score unverified |
 | 09 | [Unsupervised Clustering](09_Unsupervised_Clustering/) | Clustering | Notebook completed; corrected Kaggle submission score unverified |
+| 10 | [Bike Sharing Demand Prediction](10_Bike_Sharing_Demand/) | Time Series / Regression | Notebook and predictions completed; Kaggle score unverified |
 
 More projects will be added as they are completed.
 
