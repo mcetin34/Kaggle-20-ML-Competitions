@@ -18,6 +18,7 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 11 | [Store Item Demand Forecasting](11_Store_Item_Demand_Forecasting/) | Time Series / Regression | Notebook and predictions completed; Kaggle score unverified |
 | 12 | [Mini-Course Sales Forecasting](12_Mini_Course_Sales_Forecasting/) | Time Series / Regression | Notebook and predictions completed; Kaggle score unverified |
 | 13 | [Crab Age Prediction](13_Crab_Age_Prediction/) | ANN / Regression | Notebook and predictions completed; Kaggle score unverified |
+| 14 | [Employee Attrition Prediction](14_Employee_Attrition_Prediction/) | ANN / Binary classification | Completed; Kaggle private AUC 0.86035, public AUC 0.87643 |
 
 More projects will be added as they are completed.
 
