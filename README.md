@@ -21,6 +21,8 @@ Applied Machine Learning Portfolio – 20 Kaggle Competitions
 | 14 | [Employee Attrition Prediction](14_Employee_Attrition_Prediction/) | Completed; Kaggle private AUC 0.86035, public AUC 0.87643 |
 | 15 | [Obesity Risk Classification](15_Obesity_Risk_Classification/) | Completed; Kaggle private accuracy 0.88014, public accuracy 0.88114 |
 | 16 | [Academic Success Prediction](16_Academic_Success_Prediction/) | Notebook and predictions completed; Kaggle score unverified |
+| 17 | [Digit Recognizer](17_Digit_Recognizer/) | Notebook and predictions completed; validation accuracy 0.98976; Kaggle score unverified |
+| 18 | [Dogs vs Cats](18_Dogs_vs_Cats/) | Notebook and predictions completed; validation accuracy 0.8492; Kaggle score unverified |
 
 More projects will be added as they are completed.
 
